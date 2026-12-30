@@ -32,7 +32,7 @@ Security · Cloud · AI
 
 **Cloud & Infrastructure** · AWS, Terraform, Docker, Kubernetes, Ansible
 
-**Security** · Wazuh, MITRE ATT&CK, Sysmon, Volatility
+**Security** · Wazuh, MITRE ATT&CK, Sysmon
 
 ## 📚 Learning
 
