@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm RY125 👋
+# Hi, I'm 최락영 👋
 
 **Hanyang University ERICA · B.S. in Computer Science**
 
